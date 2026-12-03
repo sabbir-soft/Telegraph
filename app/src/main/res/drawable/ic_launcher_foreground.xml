@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Liquid-mint vault arrow -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M47,26h14v27h12L54,73L35,53h12z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M33,76h42v7h-42z" />
+</vector>
